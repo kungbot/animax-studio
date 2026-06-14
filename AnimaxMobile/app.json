@@ -13,6 +13,9 @@
       "adaptiveIcon": {
         "backgroundColor": "#090d16"
       }
+    },
+    "splash": {
+      "backgroundColor": "#090d16"
     }
   }
 }
